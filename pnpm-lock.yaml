@@ -31,8 +31,8 @@ importers:
         specifier: ^8
         version: 8.75.0(eslint@9.39.5)(typescript@5.9.3)
       '@vercel/ncc':
-        specifier: ^0.45.0
-        version: 0.45.0
+        specifier: ^0.45.1
+        version: 0.45.1
       commit-and-tag-version:
         specifier: ^13
         version: 13.6.0(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.4)
@@ -49,8 +49,8 @@ importers:
         specifier: ^2.32.0
         version: 2.32.0(@typescript-eslint/parser@8.75.0(eslint@9.39.5)(typescript@5.9.3))(eslint-import-resolver-typescript@3.10.1)(eslint@9.39.5)
       projen:
-        specifier: ^0.105.32
-        version: 0.105.32(constructs@10.8.1)
+        specifier: ^0.105.34
+        version: 0.105.34(constructs@10.8.1)
       ts-node:
         specifier: ^10.9.2
         version: 10.9.2(@types/node@24.19.5)(typescript@5.9.3)
@@ -482,8 +482,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@vercel/ncc@0.45.0':
-    resolution: {integrity: sha512-8zPi1yO2mHpoKTD+e+Bf0ZT3e+sWHSOyGapm9s7b5R0gxJi3CiFTqmeQiMEyu6ejrz2s09M8JkEoUaTWjBJPQQ==}
+  '@vercel/ncc@0.45.1':
+    resolution: {integrity: sha512-hLLY3cTTbbTWDp2s358gihg7ALksYsd+CmwEC1vweK78kL4M30VZg5Uwqw9y0LwZmF0Awtbt/7ZQI54gWja9Ug==}
     hasBin: true
 
   acorn-jsx@5.3.2:
@@ -1309,8 +1309,8 @@ packages:
     resolution: {integrity: sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g==}
     engines: {node: '>= 0.8.0'}
 
-  projen@0.105.32:
-    resolution: {integrity: sha512-pEd5WkJJjQxenPEmq6b9xw0xoGNyO5tFaeRrOVOyUoGn/EaRZRIftc/gYbutXwpWPQPrW0KCtfho+bnTi+LIyQ==}
+  projen@0.105.34:
+    resolution: {integrity: sha512-4A7ty/CsqR5h5mvjuXf41fIXW76P6Sa+292NqKaE1rrmGxCanWtvgK4+YQ47/ZSw2iLGshqldWi6aHSlWphQTQ==}
     engines: {node: '>= 22.13.0'}
     hasBin: true
     peerDependencies:
@@ -2066,7 +2066,7 @@ snapshots:
   '@unrs/resolver-binding-win32-x64-msvc@1.11.1':
     optional: true
 
-  '@vercel/ncc@0.45.0': {}
+  '@vercel/ncc@0.45.1': {}
 
   acorn-jsx@5.3.2(acorn@8.16.0):
     dependencies:
@@ -3016,7 +3016,7 @@ snapshots:
 
   prelude-ls@1.2.1: {}
 
-  projen@0.105.32(constructs@10.8.1):
+  projen@0.105.34(constructs@10.8.1):
     dependencies:
       constructs: 10.8.1
 
